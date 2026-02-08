@@ -1,0 +1,111 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 100px;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    position: fixed;
+    padding: 15px 60px;
+    box-shadow: 5px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: black;
+    z-index: 1000;
+}
+.logo img{
+  height: 60px;
+}
+.nav-tab{
+    margin-left: auto;
+}
+.nav-tab ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+.nav-tab li{
+    margin: 0;
+}
+.nav-tab a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: cursive;
+    transition: color 0.3s;
+}
+.nav-tab a:hover{
+    color: palevioletred;
+}
+.Ctn1 {
+    background: url("https://knight-bite.com/res/menu/banner.webp") no-repeat center/cover;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    justify-items: center;
+    align-items: start;
+    padding: 150px 40px 60px;
+}
+.menu-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    color: white;
+}
+.menu-item .icon{
+    width: 100px;
+    height: auto;
+}
+.menu-item p {
+    font-family: cursive;
+    font-size: 22px;
+    margin: 0;
+    color: white;
+}
+.menu-item .add-icon {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+    border: 2px solid white;
+    border-radius: 50%;
+    padding: 5px;
+}
+.footer{
+    text-align: center;
+    background: linear-gradient(to right, pink, purple,magenta);
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+/* Responsive */
+@media (max-width: 600px) {
+.header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 15px;
+}
+.Ctn1 {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        padding: 120px 20px;
+}
+ .menu-item .icon {
+        width: 70px;
+    }
+.menu-item .add-icon {
+        width: 28px;
+        height: 28px;
+}
+.menu-item p {
+        font-size: 18px;
+}
+

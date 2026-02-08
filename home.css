@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /*font-size: 35px;*/
+    font-family: cursive;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 100px;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    position: fixed;
+    padding: 15px 60px;
+    box-shadow: 5px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: black;
+    z-index: 1000;
+}
+.logo img{
+  height: 60px;
+}
+.nav-tab{
+    margin-left: auto;
+}
+.nav-tab ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+.nav-tab li{
+    margin: 0;
+}
+.nav-tab a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: cursive;
+    transition: color 0.3s;
+}
+.nav-tab a:hover{
+    color: palevioletred;
+}
+
+.footer{
+    text-align: center;
+    background: linear-gradient(to right, pink, purple,magenta);
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.b{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 15vh;
+}
+.container1{
+background: url(./app-link-background.svg) no-repeat center/cover;
+height: 100vh;
+display: flex;
+flex-direction: column;
+
+}
+.pink-btn{
+    color: white;
+    background-color: palevioletred;
+    border-radius: 15px;
+    border-color: transparent;
+    font-size: 35px;
+    margin-bottom: 1rem;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#head{
+    color: white;
+    text-align: center;
+    font-size: 70px;
+    font-weight: bold;
+    padding: 200px;
+
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+.store{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 3rem;
+    
+}
+.container2{
+    height: 70vh;
+}
+.b{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 20px;
+}
+.container3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:3.5rem;
+    flex-direction: column;
+    height: 70px;
+    background: url("./banner-1.webp") no-repeat center/cover;
+    height: 100vh;
+
+}
+
+.container4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:3.5rem;
+    flex-direction: column;
+    height: 70px;
+    background: url("./banner-2.webp") no-repeat center/cover;
+    height: 100vh;
+    text-align: center;
+}
+.grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 5vh;
+    justify-content: space-around;
+    margin-left: 5vh;
+    margin-right: 5vh;
+    row-gap: 4vh;
+    height: 100vh;   
+   /* margin-bottom: 15px;*/
+}
+.grid h2{
+    margin-bottom: 1rem;
+}
+
+.imp{
+    display: flex;
+    margin-bottom: 15px;
+}
+.imp1{
+    display: flex;
+}
+.link{
+    padding: 10px 20px ;
+}
+.Btn{
+    border-radius: 40px;
+    background: transparent;
+    border-color: white;
+    color: white;
+    padding: 10px;
+    font-size: xx-large;
+}
+.send-btn{
+    border-radius: 50px;
+    font-size: larger;
+    height: 70px;
+    width: 350px;
+    margin-top: 25px;
+}
+.cont{
+    margin-bottom: 10px;
+}
+.container5 h1{
+     text-align: center;
+     font-size: 2rem;
+     margin-bottom: 4rem;
+     margin-top: 4rem;
+}
+.fImg{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin-top: 5vh;
+}
+.photo{
+    display: flex;
+    flex-direction: row;
+    column-gap: 25px;
+}
+.imp{
+    display: flex;
+    justify-content: space-evenly;
+}
+.imp1{
+    display: flex;
+    justify-content: space-evenly;
+}
+/* Responsive code for mobile */
+@media (max-width: 600px) {
+.header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 15px;
+}
+#head {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    padding: 0;
+}
+.pink-btn {
+    font-size: 1rem;
+    padding: 10px 15px;
+}
+.store {
+    flex-direction: column;
+    gap: 1rem;
+}
+.store img {
+    width: 180px;
+    height: auto;
+}
+ .grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+.container3, .container4 {
+    min-height: 60vh;
+    font-size: 1.8rem;
+    padding: 2rem 1rem;
+}
+.fImg, .photo {
+    flex-direction: column;
+    align-items: center;
+}
+.Btn, .send-btn {
+    width: 80%;
+    font-size: 1rem;
+}
+}
+

@@ -1,0 +1,139 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 100px;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    position: fixed;
+    padding: 15px 60px;
+    box-shadow: 5px;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: black;
+    z-index: 1000;
+}
+.logo img {
+   height: 60px;
+}
+.nav-tab{
+    margin-left: auto;
+}
+.nav-tab ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+.nav-tab li{
+    margin: 0;
+}
+.nav-tab a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: cursive;
+    transition: color 0.3s;
+}
+.nav-tab a:hover{
+    color: palevioletred;
+}
+.footer{
+    text-align: center;
+    background: linear-gradient(to right, pink, purple,magenta);
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.ctn1{
+    height: 100vh;
+    background: url("https://knight-bite.com/res/about/banner.webp") no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+}
+.ctn1 p{
+    font-size: 35px;
+    font-weight: bolder;
+    color: white;
+    text-transform: uppercase;
+    font-family: cursive;
+    line-height: 1.5em;
+    max-width: 600px;
+    padding: 40px;
+}
+.ctn2{
+    display: grid;
+    grid-template-columns: auto auto;
+    column-gap: 6vh;
+    justify-content: space-around;
+    margin-left: 10vh;
+    margin-right: 10vh;
+    row-gap: 5vh;
+    height: 250vh;
+}
+.IMGS{
+    height: 400px;
+}
+.pgr{
+    font-family: cursive;
+    font-size: 20px;
+    margin-top: 50px;
+}
+.LOC{
+    font-family: cursive;
+    font-size: 20px;
+}
+.lnks{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.photo{
+    display: flex;
+    flex-direction: row;
+    column-gap: 25px;
+}
+@media (max-width: 600px) {
+.header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 15px;
+}
+.ctn1 {
+    height: 70vh;
+    justify-content: center;
+    text-align: center;
+    background-size: contain;
+    background-position: center;
+    background-color: #000;
+}
+.ctn1 p {
+    font-size: 22px;
+    padding: 15px;
+    max-width: 90%;
+}
+.ctn2 {
+    grid-template-columns: fr;
+    margin: 2vh;
+}
+.IMGS {
+    height: 250px;
+}
+.pgr, .LOC {
+        font-size: 18px;
+        margin-top: 20px;
+}
+.photo {
+        flex-direction: column;
+        row-gap: 15px;
+        align-items: center;
+}
+}
